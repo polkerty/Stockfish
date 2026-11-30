@@ -120,6 +120,12 @@ class AccumulatorStack {
     [[nodiscard]] usize find_last_usable_accumulator(Color           perspective,
                                                      const Position& pos) const noexcept;
 
+    bool catch_up(Color                     perspective,
+                  const FeatureTransformer& featureTransformer,
+                  const usize               target,
+                  const Square              ksq,
+                  const int                 psqBlock) noexcept;
+
     void forward_update_incremental(Color                     perspective,
                                     const Position&           pos,
                                     const FeatureTransformer& featureTransformer,
